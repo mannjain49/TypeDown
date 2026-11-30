@@ -1,0 +1,8 @@
+[project]
+name = "typedown"
+version = "0.1.0"
+description = "Type Down"
+requires-python = ">=3.10"
+
+[project.scripts]
+td = "typedown.__main__:main"
